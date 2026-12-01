@@ -30,7 +30,6 @@ nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:0;opacity:.85;font-size:14px}
 nav a:hover{background:rgba(255,255,255,.12);opacity:1}nav a.active{background:#fff;color:var(--brand);opacity:1;font-weight:600}
 .burger{display:none;margin-left:auto;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
-.demo-banner{background:var(--bg2);color:var(--muted);font-size:13px;padding:7px 24px;border-bottom:1px solid var(--line);border-top:3px solid var(--brand2)}
 main{max-width:1240px;margin:0 auto;padding:22px 20px 40px}
 h1{font-size:26px;margin:4px 0 4px}h2{font-size:19px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}
 .lead{color:var(--muted);margin:0 0 18px}
@@ -88,6 +87,6 @@ input[type=range]{accent-color:var(--brand2)}
   .g2,.g3,.g4{grid-template-columns:1fr}main{padding:14px 12px}.hbars .r{grid-template-columns:110px 1fr 40px}
   .member{grid-template-columns:auto 1fr}.member .score{grid-column:1/-1;text-align:left}.breakdown{grid-template-columns:repeat(3,1fr)}
   .slider{grid-template-columns:1fr 60px}.slider label{grid-column:1/-1}
-  .topbar{padding:10px 14px}.demo-banner{padding:7px 14px}
+  .topbar{padding:10px 14px}
 }
-@media print{.topbar,.demo-banner,.foot,.no-print{display:none!important}.card{box-shadow:none}}
+@media print{.topbar,.foot,.no-print{display:none!important}.card{box-shadow:none}}
